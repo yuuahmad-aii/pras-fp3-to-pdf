@@ -517,7 +517,7 @@ def run_gui():
     card_frame.columnconfigure(1, weight=1)
     
     # Border styling for card
-    card_frame.configure(bordercolor="#3e3e3e")
+    # ttk.Frame does not support bordercolor directly; use style settings instead.
     
     # Input File Picker
     lbl_input = ttk.Label(card_frame, text="Source FP3 File:", style="Card.TLabel")
